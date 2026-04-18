@@ -1,0 +1,9 @@
+.app-container { max-width: 600px; margin: 40px auto; font-family: 'Segoe UI', sans-serif; }
+.vlan-form { display: flex; gap: 10px; margin-bottom: 20px; }
+input { padding: 10px; border: 1px solid #ddd; border-radius: 4px; flex: 1; }
+button { padding: 10px 20px; background: #2563eb; color: white; border: none; border-radius: 4px; cursor: pointer; }
+button:hover { background: #1d4ed8; }
+.error-box { padding: 10px; background: #fee2e2; color: #b91c1c; border-radius: 4px; }
+.vlan-table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+.vlan-table th, .vlan-table td { padding: 12px; border-bottom: 1px solid #eee; text-align: left; }
+.vlan-table th { background: #f8fafc; }
